@@ -1,0 +1,29 @@
+SOFTWARE-AS-A-SERVICE ORDER FORM
+
+This Order Form ("Order Form") is entered into as of [DATE] between [VENDOR] ("Vendor") and [CUSTOMER] ("Customer"). This Order Form is governed by Vendor's Master Subscription Agreement available at [URL] (the "MSA") and the terms set out below.
+
+1. SERVICES
+Vendor shall provide Customer with access to its software-as-a-service platform (the "Services") as described in Vendor's Service Description.
+
+2. SUBSCRIPTION TERM AND RENEWAL
+The initial subscription term shall commence on the Effective Date and continue for twelve (12) months (the "Initial Term"). This Agreement shall automatically renew for successive twelve (12) month terms unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.
+
+3. FEES AND PAYMENT
+Customer shall pay subscription fees of GBP 50,000 per annum, invoiced annually in advance. Customer shall pay all undisputed invoices within thirty (30) days of the invoice date.
+
+4. LATE PAYMENT
+Late payments shall accrue interest at the rate of one and one-half percent (1.5%) per month or the maximum rate permitted by law, whichever is lower.
+
+5. LIMITATION OF LIABILITY
+Each party's aggregate liability arising out of or related to this Agreement shall not exceed an amount equal to the fees paid by Customer to Vendor in the six (6) months preceding the event giving rise to the claim.
+
+6. INDEMNIFICATION
+Customer shall indemnify, defend, and hold harmless Vendor from and against any and all claims, damages, losses, and expenses arising out of or resulting from Customer's use of the Services.
+
+7. TERMINATION
+This Agreement may only be terminated for material breach in accordance with Section 11 of the MSA.
+
+8. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, United States.
+
+[Signature blocks]

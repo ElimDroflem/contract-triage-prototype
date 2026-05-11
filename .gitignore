@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors
+.vscode/
+.idea/
+.DS_Store
+
+# Build / runtime output
+dist/
+build/
+audit_log.jsonl
+
+# Internal-only docs (not for the public repo or the deliverable zip)
+portswigger-build-brief.md
+cover-email.md
+*-internal.md
+*.zip

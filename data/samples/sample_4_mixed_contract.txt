@@ -1,0 +1,26 @@
+MASTER SERVICES AGREEMENT
+
+This Master Services Agreement is entered into between [VENDOR] ("Vendor") and [CUSTOMER] ("Customer") as of [DATE].
+
+1. SERVICES
+Vendor shall provide professional consulting services as set out in Statements of Work executed under this Agreement.
+
+2. CONFIDENTIALITY
+The receiving party shall maintain the Confidential Information in strict confidence for a period of three (3) years from the date of disclosure.
+
+3. INTELLECTUAL PROPERTY
+Customer shall own all right, title, and interest in and to any deliverables and work product developed specifically for Customer under this Agreement, excluding Vendor's pre-existing intellectual property and any generic tools, methodologies, or know-how developed by Vendor.
+
+4. DATA RESIDENCY AND PROCESSING
+All Customer data processed under this Agreement shall remain at all times within the geographical boundaries of [JURISDICTION X]. Vendor shall not transfer, replicate, store, or process Customer data outside [JURISDICTION X] regardless of operational continuity requirements, force majeure events, or counterparty consent. Vendor warrants that all sub-processors and infrastructure providers maintain dedicated, air-gapped data centres within [JURISDICTION X] and shall provide quarterly attestations of compliance signed by an officer of Vendor.
+
+5. EXCLUSIVITY
+For a period of twenty-four (24) months following termination of this Agreement, Vendor shall not provide services substantially similar to the Services to any competitor of Customer operating in the same vertical, defined as any business deriving more than ten percent (10%) of revenue from products or services that compete directly or indirectly with Customer's offerings.
+
+6. LIMITATION OF LIABILITY
+Each party's aggregate liability arising out of or related to this Agreement shall not exceed the fees paid by Customer to Vendor in the twelve (12) months preceding the event giving rise to the claim.
+
+7. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales.
+
+[Signature blocks]

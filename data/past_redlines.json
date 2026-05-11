@@ -1,0 +1,122 @@
+[
+  {
+    "id": "auto-renewal-001",
+    "clause_type": "auto_renewal",
+    "original_text": "This Agreement shall automatically renew for successive twelve (12) month terms unless either party provides written notice of non-renewal at least ninety (90) days prior to the end of the then-current term.",
+    "redlined_text": "This Agreement shall automatically renew for successive twelve (12) month terms unless either party provides written notice of non-renewal at least thirty (30) days prior to the end of the then-current term.",
+    "rationale": "90-day notice windows are too long for a 12-month term and effectively trap us into renewal. 30 days gives us realistic time to evaluate and cancel.",
+    "fallback_position": "Accept 60 days if the counterparty pushes back on 30."
+  },
+  {
+    "id": "nda-confidentiality-term-001",
+    "clause_type": "confidentiality_term",
+    "original_text": "The receiving party shall maintain the Confidential Information in strict confidence for a period of five (5) years from the date of disclosure.",
+    "redlined_text": "The receiving party shall maintain the Confidential Information in strict confidence for a period of three (3) years from the date of disclosure.",
+    "rationale": "Five-year confidentiality terms in mutual NDAs are longer than necessary for most commercial discussions. Three years aligns with our standard and reduces the burden of indefinite obligations on information that quickly becomes commercially irrelevant.",
+    "fallback_position": "Accept four (4) years if the counterparty pushes back, particularly for sensitive technical disclosures."
+  },
+  {
+    "id": "indemnity-mutual-001",
+    "clause_type": "indemnity_scope",
+    "original_text": "Customer shall indemnify, defend, and hold harmless Vendor from and against any and all claims, damages, losses, and expenses arising out of or resulting from Customer's use of the Services.",
+    "redlined_text": "Each party shall indemnify, defend, and hold harmless the other party from and against any and all claims, damages, losses, and expenses arising out of or resulting from the indemnifying party's breach of this Agreement, gross negligence, or wilful misconduct.",
+    "rationale": "One-way indemnities place disproportionate risk on one party for events outside their control. Mutual indemnification limited to breach, gross negligence, and wilful misconduct is the industry standard.",
+    "fallback_position": "Accept narrower mutual indemnity (breach of confidentiality and IP infringement only) if counterparty resists broader mutuality."
+  },
+  {
+    "id": "indemnity-cap-001",
+    "clause_type": "indemnity_cap",
+    "original_text": "The indemnifying party's obligations under this Section shall be unlimited and shall not be subject to any limitation of liability set forth elsewhere in this Agreement.",
+    "redlined_text": "The indemnifying party's obligations under this Section shall be capped at an amount equal to the fees paid by Customer to Vendor in the twelve (12) months preceding the claim, except for indemnification arising from breach of confidentiality, IP infringement, or wilful misconduct.",
+    "rationale": "Uncapped indemnification creates unbounded financial exposure. Capping at 12-month fees aligns indemnity with the overall liability cap while preserving carve-outs for the highest-risk categories.",
+    "fallback_position": "Accept higher multiple (2x or 3x annual fees) if counterparty pushes back, but never accept uncapped indemnification for routine commercial breach."
+  },
+  {
+    "id": "liability-cap-001",
+    "clause_type": "liability_cap",
+    "original_text": "Neither party's liability under this Agreement shall be limited in any manner.",
+    "redlined_text": "Each party's aggregate liability arising out of or related to this Agreement shall not exceed the fees paid by Customer to Vendor in the twelve (12) months preceding the event giving rise to the claim.",
+    "rationale": "Unlimited liability creates unbounded financial exposure for routine commercial relationships. A 12-month-fees cap is industry standard and aligns commercial risk with commercial value exchanged.",
+    "fallback_position": "Accept 2x annual fees if counterparty resists 1x, particularly for high-value services."
+  },
+  {
+    "id": "liability-cap-carveouts-001",
+    "clause_type": "liability_cap_carveouts",
+    "original_text": "The limitations of liability set forth in this Agreement shall apply to all claims arising out of or related to this Agreement, without exception.",
+    "redlined_text": "The limitations of liability set forth in this Agreement shall not apply to: (a) breach of confidentiality obligations; (b) infringement of intellectual property rights; (c) gross negligence or wilful misconduct; or (d) indemnification obligations under Section [X].",
+    "rationale": "Liability caps should not protect a party from its most serious failures. Carve-outs for confidentiality, IP, and gross negligence are standard and reflect the higher-stakes nature of these breaches.",
+    "fallback_position": "Accept narrower carve-outs (confidentiality and IP only) if counterparty resists the wilful misconduct exclusion."
+  },
+  {
+    "id": "termination-for-convenience-001",
+    "clause_type": "termination_for_convenience",
+    "original_text": "This Agreement may only be terminated for material breach in accordance with Section [X].",
+    "redlined_text": "This Agreement may be terminated (a) for material breach in accordance with Section [X]; or (b) by Customer for convenience upon thirty (30) days' prior written notice to Vendor.",
+    "rationale": "Termination-for-convenience rights preserve commercial flexibility for the buyer in the event of changed business circumstances, vendor underperformance not rising to material breach, or budget reallocation.",
+    "fallback_position": "Accept 60 or 90 days' notice if counterparty resists 30 days, particularly for services requiring transition planning."
+  },
+  {
+    "id": "termination-for-cause-001",
+    "clause_type": "termination_for_cause",
+    "original_text": "Either party may terminate this Agreement immediately upon any breach by the other party.",
+    "redlined_text": "Either party may terminate this Agreement for material breach by the other party if such breach remains uncured for thirty (30) days following written notice specifying the breach.",
+    "rationale": "Immediate termination rights for any breach create disproportionate risk and encourage opportunistic termination over remediation. A 30-day cure period for material breach is standard.",
+    "fallback_position": "Accept 15-day cure period for payment breaches; 30 days for all other material breaches."
+  },
+  {
+    "id": "ip-ownership-001",
+    "clause_type": "ip_ownership",
+    "original_text": "Vendor shall retain all right, title, and interest in and to any deliverables, work product, or materials developed under this Agreement.",
+    "redlined_text": "Customer shall own all right, title, and interest in and to any deliverables and work product developed specifically for Customer under this Agreement, excluding Vendor's pre-existing intellectual property and any generic tools, methodologies, or know-how developed by Vendor.",
+    "rationale": "When Customer pays for bespoke development work, Customer should own the resulting deliverables. Vendor retains its pre-existing IP and generic methodologies, which is fair and industry standard.",
+    "fallback_position": "Accept a perpetual, irrevocable, royalty-free licence to Customer in lieu of ownership transfer if counterparty resists assignment."
+  },
+  {
+    "id": "ip-licence-back-001",
+    "clause_type": "ip_licence_back",
+    "original_text": "Vendor shall not reference Customer's name, logo, or any details of the engagement in any marketing or promotional materials.",
+    "redlined_text": "Vendor may reference Customer's name and logo solely in factual customer lists with Customer's prior written approval of the specific use, which shall not be unreasonably withheld.",
+    "rationale": "Customer reference rights are a reasonable commercial benefit for Vendor and are standard in commercial agreements. Approval rights protect Customer's brand from unauthorised association.",
+    "fallback_position": "Limit to name only (no logo) if Customer brand sensitivity requires."
+  },
+  {
+    "id": "payment-terms-001",
+    "clause_type": "payment_terms",
+    "original_text": "Customer shall pay all undisputed invoices within thirty (30) days of the invoice date.",
+    "redlined_text": "Customer shall pay all undisputed invoices within sixty (60) days of the invoice date.",
+    "rationale": "Net 60 aligns with Customer's standard accounts payable cycle and working capital management. Net 30 creates payment compression that does not reflect commercial reality for mid-market and enterprise buyers.",
+    "fallback_position": "Accept net 45 if counterparty resists net 60, particularly for smaller vendors with cash flow constraints."
+  },
+  {
+    "id": "late-payment-interest-001",
+    "clause_type": "late_payment_interest",
+    "original_text": "Late payments shall accrue interest at the rate of one and one-half percent (1.5%) per month or the maximum rate permitted by law, whichever is lower.",
+    "redlined_text": "Late undisputed payments shall accrue interest at the statutory rate applicable under the Late Payment of Commercial Debts (Interest) Act 1998, calculated from the date payment was due until paid in full.",
+    "rationale": "1.5% per month compounds to over 19% per year, which is punitive and not commercially justifiable. The statutory rate is fair, predictable, and legally enforceable.",
+    "fallback_position": "Accept Bank of England base rate plus 4% if counterparty resists the statutory rate."
+  },
+  {
+    "id": "governing-law-001",
+    "clause_type": "governing_law",
+    "original_text": "This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, United States.",
+    "redlined_text": "This Agreement shall be governed by and construed in accordance with the laws of England and Wales, and the parties submit to the exclusive jurisdiction of the courts of England and Wales.",
+    "rationale": "English law as governing law for UK-headquartered Customer reduces legal cost and complexity in any dispute and is enforceable in our home jurisdiction without recognition proceedings.",
+    "fallback_position": "Accept a neutral third-party jurisdiction (e.g., Singapore, Switzerland) for international agreements where counterparty resists Customer's home law."
+  },
+  {
+    "id": "assignment-001",
+    "clause_type": "assignment",
+    "original_text": "Either party may assign this Agreement to any third party without the consent of the other party.",
+    "redlined_text": "Neither party may assign this Agreement without the prior written consent of the other party, except that either party may assign this Agreement to an affiliate or in connection with a merger, acquisition, or sale of substantially all of its assets, provided the assignee assumes all obligations under this Agreement.",
+    "rationale": "Free assignability allows a counterparty to substitute a less creditworthy or less suitable party without notice. Restricting to affiliates and M&A events preserves commercial flexibility while protecting against unilateral substitution.",
+    "fallback_position": "Accept notice (rather than consent) for assignments to wholly-owned subsidiaries."
+  },
+  {
+    "id": "audit-rights-001",
+    "clause_type": "audit_rights",
+    "original_text": "Customer may audit Vendor's records relating to this Agreement at any time upon reasonable notice.",
+    "redlined_text": "Customer may audit Vendor's records relating to this Agreement no more than once per twelve (12) month period, upon thirty (30) days' prior written notice, during normal business hours, and at Customer's expense unless the audit reveals an overpayment of more than five percent (5%), in which case Vendor shall reimburse the reasonable cost of the audit.",
+    "rationale": "Unlimited audit rights are operationally burdensome and easily abused. Constraints on frequency, notice, and timing preserve legitimate verification rights while protecting against disruption.",
+    "fallback_position": "Accept twice-yearly audits for high-value or regulated contracts."
+  }
+]

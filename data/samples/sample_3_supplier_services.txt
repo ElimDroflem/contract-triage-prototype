@@ -1,0 +1,29 @@
+SUPPLIER SERVICES AGREEMENT
+
+This Supplier Services Agreement ("Agreement") is entered into between [SUPPLIER] ("Supplier") and [CUSTOMER] ("Customer") as of [DATE].
+
+1. SERVICES
+Supplier shall provide to Customer the services described in Schedule 1 (the "Services").
+
+2. INTELLECTUAL PROPERTY
+Vendor shall retain all right, title, and interest in and to any deliverables, work product, or materials developed under this Agreement.
+
+3. LIABILITY
+Neither party's liability under this Agreement shall be limited in any manner.
+
+4. INDEMNIFICATION
+Customer shall indemnify, defend, and hold harmless Supplier from and against any and all claims, damages, losses, and expenses arising out of or resulting from Customer's use of the deliverables. The indemnifying party's obligations under this Section shall be unlimited and shall not be subject to any limitation of liability set forth elsewhere in this Agreement.
+
+5. TERMINATION
+Either party may terminate this Agreement immediately upon any breach by the other party.
+
+6. AUDIT
+Customer may audit Supplier's records relating to this Agreement at any time upon reasonable notice.
+
+7. ASSIGNMENT
+Either party may assign this Agreement to any third party without the consent of the other party.
+
+8. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, United States.
+
+[Signature blocks]

@@ -1,0 +1,36 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement ("Agreement") is entered into as of [DATE] ("Effective Date") by and between [PARTY A], a company incorporated in [JURISDICTION] with its principal place of business at [ADDRESS] ("Party A"), and [PARTY B], a company incorporated in [JURISDICTION] with its principal place of business at [ADDRESS] ("Party B").
+
+WHEREAS, the Parties wish to explore a potential business relationship (the "Purpose"); and
+WHEREAS, in connection with the Purpose, each Party may disclose to the other certain confidential and proprietary information;
+
+NOW, THEREFORE, the Parties agree as follows:
+
+1. DEFINITION OF CONFIDENTIAL INFORMATION
+"Confidential Information" means any information disclosed by one Party to the other, whether orally, in writing, or in any other form, that is marked or identified as confidential, or that a reasonable person would understand to be confidential under the circumstances.
+
+2. CONFIDENTIALITY OBLIGATIONS
+The receiving party shall maintain the Confidential Information in strict confidence for a period of five (5) years from the date of disclosure. The Receiving Party shall not disclose any Confidential Information to any third party without the prior written consent of the Disclosing Party, and shall use the Confidential Information solely for the Purpose.
+
+3. EXCLUSIONS
+Confidential Information does not include information that: (a) is or becomes publicly available through no fault of the Receiving Party; (b) was rightfully known by the Receiving Party prior to disclosure; (c) is independently developed by the Receiving Party without use of the Confidential Information; or (d) is rightfully obtained by the Receiving Party from a third party without restriction.
+
+4. RETURN OF MATERIALS
+Upon termination of discussions regarding the Purpose, or upon written request by the Disclosing Party, the Receiving Party shall promptly return or destroy all Confidential Information in its possession.
+
+5. NO LICENSE
+Nothing in this Agreement grants any license, right, title, or interest in or to any Confidential Information except the limited right to use such information for the Purpose.
+
+6. TERM
+This Agreement shall remain in effect for five (5) years from the Effective Date.
+
+7. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware, United States.
+
+8. ENTIRE AGREEMENT
+This Agreement constitutes the entire agreement between the Parties regarding the subject matter and supersedes all prior agreements.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the Effective Date.
+
+[Signature blocks]
