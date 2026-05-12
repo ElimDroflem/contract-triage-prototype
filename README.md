@@ -1,6 +1,9 @@
 # Contract Triage Prototype
 
 A working prototype of an AI system that triages incoming commercial contracts for a small in-house legal team. Each clause is compared against a library of past redlines, and the system recommends one of three actions: auto-pass, propose a specific redline, or escalate to a human.
+
+AI triages incoming contracts into auto-pass / propose redline / escalate. ~6 hours to build, runs locally with an Anthropic API key. Try it on the sample contracts in 5 minutes.
+
 ![Triage of a mixed contract showing all three confidence tiers: auto-pass for matched-standard clauses, escalations for novel ones, no hallucinated redlines](screenshots/01_sample_4_three_tiers_in_action.png)
 
 
